@@ -8,4 +8,23 @@
   border: 3px solid #67e8c2;
   margin-bottom: 24px;
   box-shadow: 0 8px 30px #0006;
+  margin-top: 24px;
+}
+
+/* Adams & Adams project artwork */
+.adams-art {
+  background:
+    linear-gradient(135deg, #172b42, #31506b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Easy Food project artwork */
+.easyfood-art {
+  background:
+    linear-gradient(135deg, #183a32, #38745b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
